@@ -88,6 +88,27 @@ so the project includes a mobile interface that helps store associates track sto
 - Buying hardware such as scanners or tablets
 - RFID tracking
 
+## Deferred Scope (CCB Decision)
+
+- **Curbside Geo-Arrival Tracking** (GPS geofence alerts, 3-minute countdown, associate response-time KPIs) was submitted as a change request on October 20, 2026. The CCB **deferred** it to a Phase 2 release after the December 4 delivery. See the [Impact Statement](Impact%20Statement.md). Related issues #24 – #29 are tracked separately from the baseline scope.
+
+## Acceptance Criteria
+
+The project is considered **done** when all of the following are true:
+
+| # | Criterion | How it is verified |
+|---|---|---|
+| AC-1 | A single real-time inventory record exists for every item at every store, warehouse, and the website | BA demo of stock lookup across 3 sample locations matches the legacy source |
+| AC-2 | Stock changes from registers and warehouse systems appear in all channels within 60 seconds | Timed test of 20 sample transactions; 95% or more under 60 seconds |
+| AC-3 | Stock lookups and searches return in 3 seconds or less | Load test at expected peak volume |
+| AC-4 | Online orders are routed to the best fulfillment location using the agreed rules, and split shipments are avoided when one location can fill the order | Routing test with sample multi-item orders from several regions |
+| AC-5 | Orders are automatically rerouted when a location cannot fill them | Test case: cancel stock at the first-choice store and confirm reroute |
+| AC-6 | Customers can complete Buy Online, Pick Up In-Store (hold, pick, notify, hand off) | End-to-end BOPIS test in the pilot store set |
+| AC-7 | Store associates can look up stock, run cycle counts, and process pickups from a mobile device | UAT sign-off by store managers in the pilot |
+| AC-8 | Nightly reconciliation flags differences between the DOMS and legacy systems | Reconciliation report reviewed for 3 consecutive nights |
+| AC-9 | Store staff complete training in about 1 hour each | Training materials and attendance records from the pilot stores |
+| AC-10 | All baseline user stories are in **Done** on the GitHub Project, handoff documentation is delivered, and the Executive Sponsor signs off | GitHub Project board, [HANDOFF.md](HANDOFF.md), and the closed *Administrative Closeout & Handoff* issue |
+
 ## Budget
 
 **Estimated total: $750,000 – $1,000,000**
@@ -168,3 +189,6 @@ The rollout cost is not fixed yet. Once the development and testing estimates ar
 - Finance team
 - IT, security, and legacy system owners
 - Shipping carriers and payment providers
+
+---
+*AI assistance: Claude (Anthropic) was used to draft the Acceptance Criteria and Deferred Scope sections based on instructor feedback. The team reviewed the final content.*

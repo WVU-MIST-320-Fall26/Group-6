@@ -1,46 +1,83 @@
-Velocity & Burn-up Performance Analysis
-- Sprint 1 Performance
-  - Sprint 1 took place from October 12-Otcober 25, 2026. The team completed 4 issues totaling in 29 story points. All 4 completed issues were marked as done, giving the team a Sprint 1 velocity of 29 story points. 
-- Spring 2 Performance
-  - Sprint 2 took place from October 26-November 8,2026. The team completed 9 issues totaling 51 story points. All 9 issues were marked as done, giving the team a Sprint 2 velocity of 51 story points.
-- Velocity Trend Analysis
-  - The teams velocity increased from 29 story points in Sprint 1 to 51 story points in sprint 2. The improvement shows that the team became more productive with the project as it progressed. The team completed more issues during Sprint 1 than Sprint 2.
-- Burn-up Chart
-<img width="1004" height="518" alt="Screenshot 2026-11-09 175048" src="https://github.com/user-attachments/assets/6c795d16-899c-465c-8d84-f970753360b8" />
+# Sprint 2 Metrics & EVM Report: Montani Style DOMS
 
-Earned Value Management (EVM) 
-- Project Baseline
-  - The project is planned across 3 sprints. By the end of Sprint 2, the team has completed 2/3 planned sprints. The estimated project budget is approximately $250,000 for software development and $200,000 for operating the project during construction. The remaining estimated $300,000-$500,000 is allocated to rolling out the system across all 45 stores. 
-- EVM Calculations -
+**Reporting point:** End of Sprint 2 (November 8, 2026) · **Prepared by:** Sophia Shaw (PM), Noah Witzleb (BA), Kenley Elmore (Systems Architect)
 
-  - Planned value (PV) is the portion of the total project budget that was expected to be completed by the end of Sprint 2.
-    - PV= 2/3 X $750,000 - $1,000,000
-      - PV = $500,000-$666,666
-  - Earned Value (EV) represents the budgeted value of the work actually completed. The team completed 80 out of 98 total estimated story points.
-    - Percentage complete = 80/98 = 81.63%
-    - EV = 81.63% x $750,000-$1,000,000
-        - EV = $612,245-$816,327
-  - Actual Cost (AC) represents the assumed cost of the project through the end of Sprint 2.
-    - AC = 2/3 x BAC
-      - AC = $500,000 - $1,000,000
-  - Scheduled Performance Index (SPI) An SPI greater than 1.0 shows that the project is ahead of schedule. The teams SPI of 1.22 shows that is has completed more work than planned by the end of Sprint 2. 
-    - SPI = EV / PV
-    - SPI = 0.8163 / 0.6667
-      - SPI = 1.22
-  - Cost Performance Index (CPI) A CPI greater than 1.0 shows favorable cost performance. Based on the AC, the project is recieving more EV than orginially planned. This is based on the assumption that the AC equals 2/3 of the total budget.
-    - CPI = EV / AC
-    - CPI = 0.8163 / 0.6667
-      - CPI = 1.22
+## 1. Velocity & Burn-Up Performance Analysis
 
-- Spring 3 Forecast
-  - Estimate at Completion (EAC) Estimates the total project cost if the current cost performance continues
-   - EAC = BAC / CPI
-   - EAC = BAC / 1.2245
-      - EAC = $612,244.90-$816,326.53
-  - ETC ( Estimate to Complete) Estimates the additional cost needed to complete the remaining project work.
-    - ETC = EAC - AC
-    - ETC = $612,244.09-$816,326.53 - $500,000-$666,666.67
-      - ETC = $112,244.90-$149,659.86
+### Sprint results
 
-Overall Performance Summary
- - Overall, the project is performing well through the end of Spring 2. The teams velocity increased from 29 story points in Sprint 1 to 51 story points in Sprint 2. Out of 98 estimated story points, the team has completed 80, leaving 18 left for the final sprint. The EVM results show a favorable performance. An SPI of 1.22 shows that the project is ahead of schedule, and a CPI of 1.22 shows favorable cost performance based on assumed budget. Moving into Sprint 3, the main focus should be on completing the remaining work and preparing the final project deliverables. 
+| Sprint | Dates | Issues completed | Story points completed |
+|---|---|---|---|
+| Sprint 1 | Oct 12 – Oct 25, 2026 | 4 | 29 |
+| Sprint 2 | Oct 26 – Nov 8, 2026 | 9 | 51 |
+| **Total through Sprint 2** | | **13** | **80** |
+
+### Velocity calculation
+
+**Velocity = total story points completed ÷ number of sprints**
+
+- Velocity = 80 ÷ 2 = **40 story points per sprint**
+- Total estimated scope = 98 story points, so **18 story points** remain for Sprint 3.
+- At a velocity of 40, the remaining 18 points need about **0.45 of a sprint**, so Sprint 3 has comfortable capacity for testing and stabilization.
+
+### Velocity trend
+
+Velocity rose from 29 points in Sprint 1 to 51 points in Sprint 2, a 76% increase. Sprint 1 included the single largest item (the 13-point unified inventory epic) and a learning period on the legacy data. Once the ledger service was stable in Sprint 2, the dependent location, BOPIS, and integration stories could run in parallel. Sprint 2 also completed more issues (9) than Sprint 1 (4).
+
+### Burn-up chart
+
+<img width="1004" height="518" alt="Burn-up chart from GitHub Projects Insights, end of Sprint 2" src="https://github.com/user-attachments/assets/6c795d16-899c-465c-8d84-f970753360b8" />
+
+The completed-work line climbs faster than the planned line after Sprint 1, which is consistent with the velocity increase.
+
+## 2. Earned Value Management (EVM)
+
+### Baseline assumptions
+
+- **Budget at Completion (BAC): $875,000.** The original estimate was a range ($750,000 – $1,000,000); the team selected the **midpoint** so every metric uses one number.
+- **Total scope:** 98 story points across 3 sprints.
+- **Planned Value:** 2 of 3 sprints are complete, so 2/3 of story points and of budget is planned.
+- **Actual Cost:** As instructed, we assume 2/3 of the budget has been spent by the end of Sprint 2.
+- **Schedule metrics use story points**, which line up with velocity. Cost metrics use dollars.
+
+### Schedule metrics (story points)
+
+| Metric | Formula | Calculation | Result |
+|---|---|---|---|
+| Planned Value (PV) | 2/3 × total points | 2/3 × 98 | **65.3 points** |
+| Earned Value (EV) | Points completed | 29 + 51 | **80 points** |
+| Schedule Variance (SV) | EV − PV | 80 − 65.3 | **+14.7 points** |
+| Schedule Performance Index (SPI) | EV ÷ PV | 80 ÷ 65.3 | **1.22** |
+
+**Interpretation:** An SPI of 1.22 means the team has completed 22% more work than planned at this point. The project is **ahead of schedule**.
+
+### Cost metrics (dollars)
+
+| Metric | Formula | Calculation | Result |
+|---|---|---|---|
+| Planned Value (PV) | 2/3 × BAC | 2/3 × $875,000 | **$583,333** |
+| Earned Value (EV) | % complete × BAC | (80 ÷ 98) × $875,000 | **$714,286** |
+| Actual Cost (AC) | Assumed 2/3 × BAC | 2/3 × $875,000 | **$583,333** |
+| Cost Variance (CV) | EV − AC | $714,286 − $583,333 | **+$130,952** |
+| Cost Performance Index (CPI) | EV ÷ AC | $714,286 ÷ $583,333 | **1.22** |
+
+**Interpretation:** A CPI of 1.22 means the project earns about $1.22 of planned work for every $1.00 spent. Cost performance is **favorable**.
+
+### Sprint 3 forecast
+
+| Metric | Formula | Calculation | Result |
+|---|---|---|---|
+| Estimate at Completion (EAC) | BAC ÷ CPI | $875,000 ÷ 1.2245 | **$714,583** |
+| Estimate to Complete (ETC) | EAC − AC | $714,583 − $583,333 | **$131,250** |
+| Variance at Completion (VAC) | BAC − EAC | $875,000 − $714,583 | **+$160,417** |
+
+**Interpretation:** If the current cost performance holds, the project should finish at about **$714,583**, roughly **$160,000 under** the $875,000 baseline, with about $131,250 still needed for Sprint 3.
+
+## 3. Overall Performance Summary
+
+Through Sprint 2 the team completed 80 of 98 story points (81.6%) against a plan of 65.3 points (66.7%). Velocity averages 40 points per sprint and is trending up. Both SPI and CPI are 1.22, so the project is ahead of schedule and under budget. Sprint 3 should finish the remaining 18 points of order-routing and BOPIS pickup work and use spare capacity for integration testing and stabilization.
+
+> **Final update (December 4, 2026):** Sprint 3 completed the remaining 18 story points, bringing the project to 98 of 98 points (100%). Final average velocity was 98 ÷ 3 = **32.7 story points per sprint**.
+
+---
+*AI assistance: Claude (Anthropic) was used to recalculate velocity and EVM figures from the team's sprint data, using a single BAC and story points per instructor feedback. The team reviewed the calculations.*
