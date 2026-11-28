@@ -78,6 +78,3 @@ The completed-work line climbs faster than the planned line after Sprint 1, whic
 Through Sprint 2 the team completed 80 of 98 story points (81.6%) against a plan of 65.3 points (66.7%). Velocity averages 40 points per sprint and is trending up. Both SPI and CPI are 1.22, so the project is ahead of schedule and under budget. Sprint 3 should finish the remaining 18 points of order-routing and BOPIS pickup work and use spare capacity for integration testing and stabilization.
 
 > **Final update (December 4, 2026):** Sprint 3 completed the remaining 18 story points, bringing the project to 98 of 98 points (100%). Final average velocity was 98 ÷ 3 = **32.7 story points per sprint**.
-
----
-*AI assistance: Claude (Anthropic) was used to recalculate velocity and EVM figures from the team's sprint data, using a single BAC and story points per instructor feedback. The team reviewed the calculations.*

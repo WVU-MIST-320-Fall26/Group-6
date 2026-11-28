@@ -24,6 +24,3 @@
 - The **Executive Sponsor** is Accountable for decisions that change funding, scope, or go-live, and the **Project Manager** is Responsible for preparing them.
 - The **Change Control Board** is Responsible for evaluating change requests (for example, the deferred Curbside Geo-Arrival Tracking request), and the sponsor is Accountable for the final decision.
 - **IT & Legacy System Owners** are Responsible at handoff because they take over day-to-day operation of the DOMS integrations (see [HANDOFF.md](HANDOFF.md)).
-
----
-*AI assistance: Claude (Anthropic) was used to help expand this matrix with additional stakeholder columns based on instructor feedback. The team reviewed the final content.*

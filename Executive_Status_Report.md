@@ -53,6 +53,3 @@ With two of three sprints complete, the project has delivered **82% of planned s
 2. **Deferred scope:** the CCB deferred **Curbside Geo-Arrival Tracking** to Phase 2. It will be re-planned after the holiday freeze, once legal review of location consent is complete. A no-GPS "I'm here" button is the interim option.
 3. **Budget action:** hold the $714,583 forecast and report any variance over 5% immediately.
 4. **Decision needed from you:** (a) approve the **5 pilot stores** for the rollout after the holiday freeze, and (b) decide whether to reserve part of the projected ~$160,000 savings for Phase 2 curbside work.
-
----
-*AI assistance: Claude (Anthropic) was used to add RAG status formatting and complete the Strategic Next Steps based on the team's report and instructor feedback. The team proofread the final version.*

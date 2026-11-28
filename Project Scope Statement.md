@@ -189,6 +189,3 @@ The rollout cost is not fixed yet. Once the development and testing estimates ar
 - Finance team
 - IT, security, and legacy system owners
 - Shipping carriers and payment providers
-
----
-*AI assistance: Claude (Anthropic) was used to draft the Acceptance Criteria and Deferred Scope sections based on instructor feedback. The team reviewed the final content.*

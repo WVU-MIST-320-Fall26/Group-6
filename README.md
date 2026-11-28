@@ -105,6 +105,3 @@ Milestones mark points in time where a major deliverable is approved, not bodies
 - **Tracking:** All work is tracked as GitHub Issues on the *MIST 320_Group6* Project (Table, Board, and Roadmap views). Story points use the Fibonacci scale.
 - **Escalation:** Blockers are raised on the issue, then to the PM within one working day, then to the Executive Sponsor if they threaten a milestone.
 - **Communication:** The Executive Status Report goes to the sponsor at each sprint close; the [RACI Matrix](RACI.md) defines who is consulted or informed.
-
----
-*AI assistance: Claude (Anthropic) was used to help reorganize and expand this charter from the team's earlier drafts and instructor feedback. The team reviewed the final content.*

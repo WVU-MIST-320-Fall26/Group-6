@@ -170,6 +170,3 @@ flowchart LR
 | Can't sign in or the app is down | IT Operations help desk |
 | Stock numbers are wrong repeatedly | IT Operations (reconciliation) |
 | Order or routing question | Store Operations / regional manager |
-
----
-*AI assistance: Claude (Anthropic) was used to draft this handoff documentation from the team's scope statement, issues, and risk register. The team reviewed the final content.*

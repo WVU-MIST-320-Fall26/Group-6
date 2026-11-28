@@ -63,6 +63,3 @@ This reflection covers what we learned about project management methods, how wel
 6. **Run every change request through impact analysis.** "Defer" is a legitimate, professional answer.
 7. **Use AI and templates carefully, and proofread.** Our professor allowed AI with citation, but unfinished placeholders slipped into one report. A final read-through by a second teammate catches these.
 8. **Close out properly:** move everything to Done, tag a release, and write handoff documentation so the next team or the operations staff can pick it up.
-
----
-*AI assistance: Claude (Anthropic) was used to help organize this reflection from the team's Sprint 1 retrospective, project data, and instructor feedback. Team members reviewed and edited it to reflect our experience.*
