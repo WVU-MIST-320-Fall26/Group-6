@@ -1,5 +1,7 @@
 # Executive Status Report: Montani Style Distributed Order Management System
 
+> **Document status:** Final – Release v1.0 (December 4, 2026)
+
 **To:** Executive Sponsor, Montani Style · **From:** Sophia Shaw, Project Manager · **Reporting point:** End of Sprint 2 (November 8, 2026)
 
 ## Overall Health: 🟢 GREEN

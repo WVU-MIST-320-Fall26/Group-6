@@ -1,5 +1,7 @@
 # RACI Matrix: Montani Style DOMS
 
+> **Document status:** Final – Release v1.0 (December 4, 2026)
+
 **R** = Responsible (does the work) · **A** = Accountable (owns the outcome, one per row) · **C** = Consulted (gives input) · **I** = Informed (kept up to date)
 
 | Task / Deliverable | Executive Sponsor | Change Control Board | Project Manager (Sophia Shaw) | Lead Business Analyst (Noah Witzleb) | Systems Architect (Kenley Elmore) | Store Operations (Managers & Associates) | IT & Legacy System Owners | Finance |

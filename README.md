@@ -1,5 +1,7 @@
 # Project Charter: Montani Style Distributed Order Management System (DOMS)
 
+> **Document status:** Final – Release v1.0 (December 4, 2026)
+
 | | |
 |---|---|
 | **Client** | Montani Style (national apparel retailer, 45 stores + e-commerce) |

@@ -1,5 +1,7 @@
 # Handoff Documentation: Montani Style DOMS
 
+> **Document status:** Final – Release v1.0 (December 4, 2026)
+
 **Release:** v1.0 (baseline deliverables) · **Handoff date:** December 4, 2026 · **Handed off by:** Group 6 (Sophia Shaw, Noah Witzleb, Kenley Elmore) · **Receiving owners:** Montani Style IT Operations, legacy system owners, and Store Operations
 
 This document gives the operating team what it needs to run and support the Distributed Order Management System (DOMS) after the project closes. It has three parts:

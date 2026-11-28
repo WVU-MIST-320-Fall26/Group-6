@@ -1,5 +1,7 @@
 # Sprint 2 Metrics & EVM Report: Montani Style DOMS
 
+> **Document status:** Final – Release v1.0 (December 4, 2026)
+
 **Reporting point:** End of Sprint 2 (November 8, 2026) · **Prepared by:** Sophia Shaw (PM), Noah Witzleb (BA), Kenley Elmore (Systems Architect)
 
 ## 1. Velocity & Burn-Up Performance Analysis

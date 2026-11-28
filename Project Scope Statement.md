@@ -1,4 +1,7 @@
 # Project Scope Statement
+
+> **Document status:** Final – Release v1.0 (December 4, 2026)
+
 ## Overview
 __Name:__ : Montani Style Distributed Order Management System (DOMS)
 

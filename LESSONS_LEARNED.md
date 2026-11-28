@@ -1,5 +1,7 @@
 # Final Lessons Learned: Montani Style DOMS (Group 6)
 
+> **Document status:** Final – Release v1.0 (December 4, 2026)
+
 **Team:** Sophia Shaw (Project Manager / Scrum Master), Noah Witzleb (Lead Business Analyst), Kenley Elmore (Systems Architect)
 **Project window:** September 21 – December 4, 2026 · **Outcome:** 98 of 98 baseline story points delivered across 3 sprints; one change request deferred to Phase 2
 
